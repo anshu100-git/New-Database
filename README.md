@@ -57,16 +57,6 @@ cd New-Database
 npm install
 ```
 
-### Environment Variables
-
-Create a `.env` file in the project root:
-
-```env
-PORT=3000
-CONNECTION_STRING=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-```
-
 ### Run the Server
 
 ```bash
